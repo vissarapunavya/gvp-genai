@@ -1,0 +1,17 @@
+create new project 
+to create virtual environment
+activate VE
+install all the dependencies-groq,streamlit,dotenv
+you need to create a new api key - groq
+store the secrete in the .env file
+import all libraries that you need at the top of the file
+load the .env file
+create the client of groq llm
+create the promt-read the promt from the user in fronetned and send to llm
+call the llm to get the response
+display the response on the frontend
+
+frontend requirements
+we need a text box
+we need to generate response
+show the response

@@ -1,0 +1,30 @@
+requirements:
+
+given a pdf doc and user question and the conversation the output of the user question should be accurate
+
+steps:
+
+create a new project
+create a new VE
+activate VE
+create a new file called requirements.txt
+list down all the dependencies in the requirements.txt file
+install all the dependencies in the requirements.txt file
+get the api key 
+create a .env file
+store the secrets of your project in the .env
+Import all the dependencies at the top of your file 
+load the .env file 
+create the connection to embedding model and also llm model
+create the connection to the vector DB - ChromaDB
+Load existing ChromaDB from disk if already pdf is present 
+otherwise Load the pdf document 
+Divide the pdf into chunks - based on paragraph or sentence 
+Embed the chunks and store it in the vectorDB
+Take the input query from the user
+convert the query into a vector 
+Find similar vectors in the chromaDB 
+Test the similarity 
+create the rag prompt 
+call the llm with the prompt 
+get the response and print on the screen 

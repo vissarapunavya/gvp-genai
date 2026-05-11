@@ -1,0 +1,39 @@
+Requirements:
+
+I wanted to build three diff chains
+ 1.menu chains
+ 2.order chains
+ 3.general chains
+now based on user prompt i wanted to invoke or call the right chain
+and then print the result
+
+steps to solve the above problem:
+create a new project
+create a new VE
+activate the VE
+install all the dependencies
+create a .env file
+store all the secrets in the .env file(api key)
+import all the libraries at the top of ur file for ur program
+load the .env file
+create the connection to the model
+create the prompts for all the three chains
+parser=StrOutParser()
+based on the user prompt u need to route the prompt to th rgt chain
+print the result on the screen
+
+
+lecl-chains (langchain expressionlanguage)
+
+
+
+
+
+y=mx+c
+y=w1x1+w2x2
+
+before training i randmly initiate thw weights
+w1=1,w2=2
+y1=10+16=26=0
+loss=(1-0)=1=100
+
